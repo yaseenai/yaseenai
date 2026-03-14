@@ -3,7 +3,7 @@
 ## Software Engineer | Research Associate 
 
 * 🎓 Bachelors in Computer Science with specialization in Software & AI from University of Malakand (2019-2023)
-* 🌍 Based in KPK, Pakistan
+* 🌍 Based in Islamabad, Pakistan
 * 💼 Software Engineer & Research Associate at [One Network](https://onenetwork.pk/)
 * 🖥️ View my portfolio at [yaseenai.github.io](https://yaseenai.github.io/)
 * ✉️ Contact me at [yaseenaidev@gmail.com](mailto:yaseenaidev@gmail.com)
