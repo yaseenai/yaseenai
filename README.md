@@ -1,13 +1,13 @@
-# Hi, I'm Brhane Giday
+# Hi, I'm Muhammad Yaseen
 
 ## Software Engineer | Research Associate 
 
-* 🎓 MSc in Information Technology with specialization in Software & AI from Carnegie Mellon University Africa (2023-2024)
-* 🌍 Based in Kigali, Rwanda
-* 💼 Software Engineer & Research Associate at [Upanzi Network](https://www.africa.engineering.cmu.edu/research/upanzi/index.html)
-* 🖥️ View my portfolio at [brhane-giday.vercel.app](http://brhane.vercel.app/)
-* ✉️ Contact me at [brhane5giday@gmail.com](mailto:brhane5giday@gmail.com)
-* 🌍 LinkedIn https://www.linkedin.com/in/brhane-giday
+* 🎓 Bachelors in Computer Science with specialization in Software & AI from University of Malakand (2019-2023)
+* 🌍 Based in KPK, Pakistan
+* 💼 Software Engineer & Research Associate at [One Network](https://onenetwork.pk/)
+* 🖥️ View my portfolio at [yaseenai.github.io](https://yaseenai.github.io/)
+* ✉️ Contact me at [yaseenaidev@gmail.com](mailto:yaseenaidev@gmail.com)
+* 🌍 LinkedIn https://www.linkedin.com/in/yaseenuom
 * 🔍 Background in technical leadership, fullstack development, and Product design with 5+ years of experience
 
 ## About Me
