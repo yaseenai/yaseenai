@@ -12,34 +12,33 @@
 
 ## About Me
 
-I'm a Software Engineer and UI/UX designer with over 6 years of industry experience, bringing a unique blend of technical expertise and creative vision. My professional journey has equipped me with skills in technical leadership, conducting thorough code reviews, and architecting robust solutions. 
+I'm a Full-Stack AI Engineer and Researcher with over 5 years of industry experience, bringing a unique blend of machine learning expertise and robust system architecture. My professional journey has equipped me with skills in technical leadership, managing the complete engineering lifecycle, and architecting scalable solutions from initial concept to cloud deployment. 
 
-I specialize in fullstack web development, with particular focus on React/Next.js ecosystems and UI/UX design. I have experience with Web3 technologies and am passionate about exploring innovative applications in this space. My approach involves meticulous attention to detail and a focus on creating sustainable solutions that deliver tangible results.
+I specialize in artificial intelligence and full-stack development, with a particular focus on Computer Vision, Generative AI, and modern web ecosystems like Next.js and FastAPI. I have extensive experience with LLMs, RAG pipelines, and deep learning frameworks, and I am passionate about bridging the gap between advanced ML models and production-ready user interfaces. My approach involves meticulous attention to detail and a focus on crafting resilient, secure systems that deliver real-world business impact.
 
-Currently, I'm applying my expertise at Upanzi Network under CMU-Africa, where I'm involved in software engineering and research initiatives focused on sustainable technologies.
-
+Currently, I'm applying my expertise at One Network - FWO, where I'm involved in designing and deploying scalable AI/ML microservices focused on network optimization and automated infrastructure monitoring.
 
 ## Current Projects
-- **Upanzi Network Research Initiatives**: Working on sustainable technology solutions in Africa
-- **AI Chatbot Integration Systems**: Developing intelligent conversational interfaces
-- **Course Recommendation Systems**: Building LLM-based educational technology solutions
-- **Web3 Applications**: Exploring decentralized application development
+- **AI Call Center Voice Bot**: Developing an end-to-end voice AI pipeline with real-time speech-to-text, LLM integration, and text-to-speech capabilities
+- **Vehicle Visual Similarity Engine**: Building deep learning models and REST APIs for toll fraud detection and smart city enforcement workflows
+- **Smart Automated Car Parking System**: Engineering IoT/RFID-based infrastructure with real-time slot management and contactless payments
+- **HRMS Role-Aware AI Chatbot**: Exploring enterprise generative AI solutions with granular role-based access control and RAG pipelines
 
 ## Previous Experience
-- **Better Mobile Security** (2022-2024): Senior Frontend Developer & Tech Lead
-- **DoubleDice** (2021-2022): Senior Frontend Developer (Web3)
-- **MAD Technologies** (2019-2021): Frontend Developer & UI/UX Designer
+- **One Network - FWO** (2025-Present): AI Engineer
+- **EmporionSoft Pvt Ltd** (2024-2025): AI Engineer
+- **Evolve Innovative Solutions** (2023): Machine Learning Engineer
 
 ## Open for Collaboration
 I'm interested in collaborating on:
-- Sustainability technology solutions
-- AI integration projects
-- Course recommendation systems using LLMs
-- Web3 applications
-- UI/UX design projects
-- Salon management systems
-- Online mental health platforms
-- Event management systems
+- End-to-end AI/ML application development
+- Computer vision and smart city infrastructure projects
+- Enterprise chatbots and LLM integrations
+- Scalable microservices and cloud deployments
+- Generative AI solutions for mobile and web
+- IoT and RFID integration systems
+- Automated document and multimedia generation
+- Full-stack web development projects
 
 ## Let's Connect
 
